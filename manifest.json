@@ -1,0 +1,10 @@
+{
+  "id": "ui-bridge",
+  "name": "UI Bridge",
+  "version": "0.1.0",
+  "minAppVersion": "1.8.7",
+  "description": "Lets your own obsidian-web-mcp server open notes in this app, so Claude can show you a note.",
+  "author": "JHorace",
+  "authorUrl": "https://github.com/JHorace",
+  "isDesktopOnly": false
+}
