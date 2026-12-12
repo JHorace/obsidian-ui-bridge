@@ -62,6 +62,12 @@ export default class UiBridgePlugin extends Plugin {
     });
 
     this.registerDomEvent(window, "focus", () => this.client.focus());
+    // Notes in windows of their own.
+    this.registerEvent(
+      this.app.workspace.on("window-open", (_, popout) =>
+        this.registerDomEvent(popout, "focus", () => this.client.focus()),
+      ),
+    );
     this.registerDomEvent(window, "online", () => this.client.reconnect());
     this.registerDomEvent(document, "visibilitychange", () => this.visibilityChanged());
 
